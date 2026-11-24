@@ -2,3 +2,4 @@ Hallo Git!
 Das ist meine erste Änderung! 
 Das ist meine zweite Änderung!
 Wichtige Änderung in main.
+Neue Zeile aus meinem Feature-Branch
