@@ -1,3 +1,4 @@
 Hallo Git!
 Das ist meine erste Änderung! 
 Das ist meine zweite Änderung!
+Neue Zeile aus meinem Feature-Branch
