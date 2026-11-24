@@ -1,4 +1,4 @@
-Hallo Git!
+Hallo Git, schön dich zu sehen!
 Das ist meine erste Änderung! 
 Das ist meine zweite Änderung!
 Wichtige Änderung in main.
