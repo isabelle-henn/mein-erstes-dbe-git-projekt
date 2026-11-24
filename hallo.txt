@@ -1,4 +1,3 @@
 Hallo Git!
 Das ist meine erste Änderung! 
 Das ist meine zweite Änderung!
-Vierte Zeile zum Üben.
