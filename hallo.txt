@@ -1,2 +1,2 @@
 Hallo Git!
-Das ist meine erste Änderung!
+Das ist meine erste Änderung! 
