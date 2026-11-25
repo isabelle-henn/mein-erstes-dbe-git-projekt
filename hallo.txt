@@ -3,3 +3,4 @@ Diese Zeile habe ich auf GitHub und meinem Computer geändert.
 Das ist meine zweite Änderung!
 Wichtige Änderung in main.
 Neue Zeile aus meinem Feature-Branch
+Kontakt: Max Mustermann
