@@ -1,2 +1,3 @@
 Meine Notizen zu Git
 Untracked heißt: Git kennt die Datei noch nicht.
+VS Code zeigt mir Git direkt im Editor.
